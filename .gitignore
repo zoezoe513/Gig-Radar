@@ -1,0 +1,28 @@
+# System Files
+.DS_Store
+
+# Backend (Python/FastAPI)
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+backend/database.db
+backend/.env
+backend/.pytest_cache/
+*.pyc
+*.pyo
+
+# Frontend (Next.js/Node)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/.vercel/
+
+# Logs and Debug
+*.log
+debug_kijiji_page_*.png
